@@ -63,7 +63,7 @@ Sua chave de API fica **somente na sua máquina** (salva localmente em `data/con
 
 ### Instalação
 ```powershell
-git clone <URL_DO_SEU_REPOSITORIO>
+git clone https://github.com/Mendes-do-Xeon/craude.git
 cd craude
 npm install
 npm run build

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-server/
+dist-electron/
+release/
+data/
+.env
+.env.*
+!.env.example
+*.log
+*.lnk
+
